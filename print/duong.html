@@ -1,18 +1,29 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><title>Danh thiếp — Dương</title>
-<style>
+<style>@font-face { font-family: "Barlow"; font-weight: 400; font-display: swap;
+  src: url("../fonts/barlow-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow"; font-weight: 400; font-display: swap;
+  src: url("../fonts/barlow-400-vietnamese.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Barlow"; font-weight: 500; font-display: swap;
+  src: url("../fonts/barlow-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow"; font-weight: 500; font-display: swap;
+  src: url("../fonts/barlow-500-vietnamese.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Barlow"; font-weight: 600; font-display: swap;
+  src: url("../fonts/barlow-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow"; font-weight: 600; font-display: swap;
+  src: url("../fonts/barlow-600-vietnamese.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Barlow C"; font-weight: 600; font-display: swap;
+  src: url("../fonts/barlow-condensed-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow C"; font-weight: 600; font-display: swap;
+  src: url("../fonts/barlow-condensed-600-vietnamese.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
 @font-face { font-family: "Barlow C"; font-weight: 700; font-display: swap;
-  src: url("../fonts/barlow-condensed-700-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  src: url("../fonts/barlow-condensed-700-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Barlow C"; font-weight: 700; font-display: swap;
-  src: url("../fonts/barlow-condensed-700-vietnamese.woff2") format("woff2");
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+  src: url("../fonts/barlow-condensed-700-vietnamese.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
 @font-face { font-family: "Barlow C"; font-weight: 800; font-display: swap;
-  src: url("../fonts/barlow-condensed-800-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  src: url("../fonts/barlow-condensed-800-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Barlow C"; font-weight: 800; font-display: swap;
-  src: url("../fonts/barlow-condensed-800-vietnamese.woff2") format("woff2");
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+  src: url("../fonts/barlow-condensed-800-vietnamese.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
 @page { size: 94mm 58mm; margin: 0; }
 * { box-sizing: border-box; margin: 0; }
 html, body { width: 94mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -55,7 +66,7 @@ body { font-family: "Segoe UI", Arial, sans-serif; color: #2A1A10; }
 <section class="pg back">
  <div class="txt"><p class="prod">Cửa cuốn<br>Cửa kéo<br>Cửa nhôm kính</p>
   <p class="tag">Sản xuất &amp; lắp đặt tại Cần Thơ từ 2005</p></div>
- <p class="addr">235–237 Võ Văn Kiệt (281 cũ)<br>P. Bình Thủy, TP. Cần Thơ<br><b>hungthanhphat.vn</b></p>
+ <p class="addr">235-237 Võ Văn Kiệt (281 cũ)<br>P. Bình Thủy, TP. Cần Thơ<br><b>hungthanhphat.vn</b></p>
  <div class="qr"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#2a1a10" d="M0 0.5h7m2 0h1m1 0h1m1 0h1m3 0h4m2 0h1m2 0h7m-33 1h1m5 0h1m3 0h1m2 0h3m1 0h1m2 0h1m1 0h1m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m3 0h1m1 0h1m1 0h2m1 0h2m4 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h3m3 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h1m2 0h1m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m1 0h3m1 0h5m1 0h2m4 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m5 0h2m2 0h1m2 0h3m-24 1h1m1 0h5m4 0h1m1 0h6m1 0h1m1 0h3m1 0h5m-30 1h2m2 0h1m2 0h1m1 0h3m3 0h1m1 0h4m1 0h1m2 0h2m1 0h2m1 0h1m-32 1h3m2 0h1m3 0h1m4 0h1m2 0h1m3 0h1m1 0h2m2 0h1m1 0h2m-30 1h1m1 0h1m2 0h3m4 0h3m4 0h2m1 0h2m2 0h3m1 0h1m-33 1h1m4 0h2m2 0h2m4 0h1m2 0h2m3 0h3m1 0h3m1 0h2m-33 1h3m1 0h1m6 0h2m1 0h4m2 0h1m2 0h1m1 0h2m4 0h2m-33 1h2m2 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h1m3 0h2m3 0h2m-28 1h2m7 0h1m2 0h1m1 0h5m2 0h4m1 0h1m-30 1h1m2 0h1m1 0h2m1 0h4m3 0h2m1 0h1m4 0h2m1 0h2m3 0h1m-32 1h1m1 0h2m2 0h3m1 0h4m1 0h5m2 0h1m2 0h2m1 0h2m1 0h1m-33 1h1m4 0h9m1 0h1m1 0h1m4 0h1m4 0h2m1 0h2m-31 1h4m3 0h1m2 0h1m3 0h1m1 0h2m1 0h4m3 0h5m-32 1h3m1 0h6m2 0h2m2 0h1m3 0h2m5 0h3m-30 1h1m1 0h1m1 0h2m2 0h1m1 0h1m1 0h4m1 0h2m4 0h1m2 0h1m2 0h1m2 0h1m-33 1h1m1 0h1m1 0h4m2 0h1m2 0h4m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h3m-32 1h1m2 0h2m3 0h3m2 0h3m5 0h1m5 0h6m-33 1h1m1 0h1m3 0h1m4 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h6m1 0h2m-25 1h3m2 0h1m2 0h1m1 0h4m2 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m2 0h4m2 0h2m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h1m3 0h3m1 0h1m4 0h1m1 0h2m3 0h3m-31 1h1m1 0h3m1 0h1m1 0h2m3 0h2m3 0h2m1 0h1m2 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h4m2 0h2m1 0h3m2 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h6m3 0h1m1 0h1m2 0h6m2 0h1m-31 1h1m5 0h1m2 0h1m1 0h4m1 0h1m2 0h4m2 0h2m1 0h3m-31 1h7m1 0h1m1 0h4m3 0h3m2 0h6m3 0h1"/></svg>
 </div>
   <p><b><svg class="nfc" viewBox="0 0 24 24" fill="none" stroke="#F5B800" stroke-width="2.4" stroke-linecap="round"><path d="M6 8.5a5 5 0 0 1 0 7"/><path d="M10 6a9 9 0 0 1 0 12"/><path d="M14 3.5a13 13 0 0 1 0 17"/></svg>Chạm hoặc quét</b>để lưu số vào máy</p></div>

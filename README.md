@@ -6,6 +6,7 @@ NFC + QR business cards for Hưng Thành Phát. A tap or scan opens the person's
 | Người | Chip + QR hold | Thẻ in |
 |---|---|---|
 | Mai Văn Trung — Giám đốc | `https://hughmai.github.io/htp-danh-thiep/trung/` | `print/trung.pdf` |
+| Mai Trung Hiếu — Quản lý kinh doanh | `https://hughmai.github.io/htp-danh-thiep/hieu/` | `print/hieu.pdf` |
 | Hải — KTV cửa cuốn, cửa kéo | `https://hughmai.github.io/htp-danh-thiep/hai/` | `print/hai.pdf` |
 | Dương — KTV nhôm kính | `https://hughmai.github.io/htp-danh-thiep/duong/` | `print/duong.pdf` |
 
@@ -20,7 +21,10 @@ as a GitHub Pages custom domain: GitHub then redirects the old `github.io` links
 cards keep working.
 
 ## Edit / publish
-All content lives in `PEOPLE` at the top of `build.py`.
+All content lives in `PEOPLE` at the top of `build.py`. Each person's drawing comes from
+`art/prompts/<slug>.txt`: `bash art/gen.sh` makes the Nano Banana render and its line drawing
+in `art/raw/` (skips files that exist), then `build.py` crops them into `art/web/`. Embed each
+new image's prompt with `impeccable embed-prompt` (see DESIGN.md).
 ```
 PYTHONIOENCODING=utf-8 python build.py      # docs/ (website) + print/*.pdf
 PYTHONIOENCODING=utf-8 python test_build.py # links, vCard format, printed QR decodes to the right URL
@@ -30,6 +34,11 @@ Close the PDFs in any viewer first; a PDF open in Foxit can't be rewritten (buil
 
 ## Hosting
 GitHub Pages, branch `main`, folder `/docs`. Free, HTTPS, nothing to keep running.
+
+## Printing at home — A4 sticker sheet
+`print/a4-nfc.pdf`: one row per person, front | back, each 85 × 54 mm. Print on A4 at **100 % (Actual size)**,
+check the 50 mm bar, cut on the marks at the paper edge, stick front and back on the two faces of a blank NFC card.
+Write each person's URL to the chip with NFC Tools (Write → URL), tap-test it, then lock it.
 
 ## Printing — gửi tiệm in
 - Send `print/<slug>.pdf`. Page 1 = mặt trước, page 2 = mặt sau. 94×58 mm = **90×54 mm + 2 mm

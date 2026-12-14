@@ -9,7 +9,7 @@ import fitz
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build import PEOPLE, PRINT, SITE, card_url, intl  # noqa: E402
+from build import CH, CW, GX, GY, PEOPLE, PRINT, SITE, card_url, intl  # noqa: E402
 
 fails = []
 
@@ -52,6 +52,23 @@ for p in PEOPLE:
     img = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width, pix.n)[:, :, :3]
     found, _, _ = cv2.QRCodeDetector().detectAndDecode(np.ascontiguousarray(img))
     check(found == card_url(p), f"{s}: printed QR decodes to {card_url(p)} (got {found!r})")
+
+doc = fitz.open(PRINT / "a4-nfc.pdf")
+size = [round(v / 72 * 25.4) for v in (doc[0].rect.width, doc[0].rect.height)]
+check(len(doc) == 1 and size == [210, 297], f"a4 sheet: 1 page A4 (got {len(doc)}, {size})")
+for i, p in enumerate(PEOPLE):                     # row i, back card = right column
+    clip = fitz.Rect(*(v / 25.4 * 72 for v in (GX + CW, GY + i * CH, GX + 2 * CW, GY + (i + 1) * CH)))
+    pix = doc[0].get_pixmap(dpi=400, clip=clip)
+    img = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width, pix.n)[:, :, :3]
+    found, _, _ = cv2.QRCodeDetector().detectAndDecode(np.ascontiguousarray(img))
+    check(found == card_url(p), f"a4 sheet row {i + 1}: QR decodes to {card_url(p)} (got {found!r})")
+
+team = (SITE / "index.html").read_text(encoding="utf-8")
+for p in PEOPLE:
+    check(f'href="{p["slug"]}/"' in team, f"team: links to {p['slug']}/")
+    check(f'href="tel:{intl(p["phone"])}"' in team, f"team: number calls {intl(p['phone'])}")
+for ref in re.findall(r'(?:src|href)="(assets/[^"]+)"', team):
+    check((SITE / ref).exists(), f"team: local link {ref} exists")
 
 print(f"\n{'ALL PASS' if not fails else f'{len(fails)} FAILED'}")
 sys.exit(1 if fails else 0)

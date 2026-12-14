@@ -1,0 +1,23 @@
+{
+ "id": "r1-pick",
+ "kind": "pick",
+ "label": "Khung tên bản vẽ",
+ "kicker": "IMPECCABLE’S PICK",
+ "lineage": "the title block and dimension lines of a door shop drawing",
+ "thesis": "The card is a shop drawing: a measured door elevation, the person's details in the title block.",
+ "palette": [
+  "#F4F7FA",
+  "#12325A",
+  "#DFE8F1",
+  "#FFFFFF"
+ ],
+ "materials": [
+  "drafting grid",
+  "dimension lines",
+  "title-block table"
+ ],
+ "viewport": "A door elevation with real-looking dimension lines, the title block below holding name, role, number; save beneath.",
+ "risk": "The blueprint look is familiar from many trade sites.",
+ "html": "C:/Users/mth97/htp-danh-thiep/.impeccable/mocks/decision/r1-pick.html",
+ "htmlFrame": "390x844"
+}

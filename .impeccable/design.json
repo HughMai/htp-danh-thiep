@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T08:50:33+00:00",
+  "title": "Design System: HTP Door danh thiếp",
+  "extensions": {
+    "colorMeta": {
+      "drafting-ink": {
+        "role": "primary",
+        "displayName": "Drafting Ink",
+        "canonical": "#12325A",
+        "tonalRamp": [
+          "oklch(15% 0.081 256)",
+          "oklch(26% 0.081 256)",
+          "oklch(38% 0.081 256)",
+          "oklch(49% 0.081 256)",
+          "oklch(60% 0.081 256)",
+          "oklch(72% 0.081 256)",
+          "oklch(83% 0.081 256)",
+          "oklch(95% 0.081 256)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "#48627F",
+        "tonalRamp": [
+          "oklch(15% 0.056 252)",
+          "oklch(26% 0.056 252)",
+          "oklch(38% 0.056 252)",
+          "oklch(49% 0.056 252)",
+          "oklch(60% 0.056 252)",
+          "oklch(72% 0.056 252)",
+          "oklch(83% 0.056 252)",
+          "oklch(95% 0.056 252)"
+        ]
+      },
+      "redline-red": {
+        "role": "secondary",
+        "displayName": "Redline Red",
+        "canonical": "#C8102E",
+        "tonalRamp": [
+          "oklch(15% 0.200 22)",
+          "oklch(26% 0.200 22)",
+          "oklch(38% 0.200 22)",
+          "oklch(49% 0.200 22)",
+          "oklch(60% 0.200 22)",
+          "oklch(72% 0.200 22)",
+          "oklch(83% 0.200 22)",
+          "oklch(95% 0.200 22)"
+        ]
+      },
+      "redline-red-deep": {
+        "role": "secondary",
+        "displayName": "Redline Red Deep",
+        "canonical": "#9E0C24",
+        "tonalRamp": [
+          "oklch(15% 0.173 22)",
+          "oklch(26% 0.173 22)",
+          "oklch(38% 0.173 22)",
+          "oklch(49% 0.173 22)",
+          "oklch(60% 0.173 22)",
+          "oklch(72% 0.173 22)",
+          "oklch(83% 0.173 22)",
+          "oklch(95% 0.173 22)"
+        ]
+      },
+      "drafting-paper": {
+        "role": "neutral",
+        "displayName": "Drafting Paper",
+        "canonical": "#FBFCFD",
+        "tonalRamp": [
+          "oklch(15% 0.002 248)",
+          "oklch(26% 0.002 248)",
+          "oklch(38% 0.002 248)",
+          "oklch(49% 0.002 248)",
+          "oklch(60% 0.002 248)",
+          "oklch(72% 0.002 248)",
+          "oklch(83% 0.002 248)",
+          "oklch(95% 0.002 248)"
+        ]
+      },
+      "grid-minor": {
+        "role": "neutral",
+        "displayName": "Grid Minor",
+        "canonical": "#E6ECF2",
+        "tonalRamp": [
+          "oklch(15% 0.010 248)",
+          "oklch(26% 0.010 248)",
+          "oklch(38% 0.010 248)",
+          "oklch(49% 0.010 248)",
+          "oklch(60% 0.010 248)",
+          "oklch(72% 0.010 248)",
+          "oklch(83% 0.010 248)",
+          "oklch(95% 0.010 248)"
+        ]
+      },
+      "grid-major": {
+        "role": "neutral",
+        "displayName": "Grid Major",
+        "canonical": "#D2DCE6",
+        "tonalRamp": [
+          "oklch(15% 0.017 248)",
+          "oklch(26% 0.017 248)",
+          "oklch(38% 0.017 248)",
+          "oklch(49% 0.017 248)",
+          "oklch(60% 0.017 248)",
+          "oklch(72% 0.017 248)",
+          "oklch(83% 0.017 248)",
+          "oklch(95% 0.017 248)"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "#EDF2F7",
+        "tonalRamp": [
+          "oklch(15% 0.009 248)",
+          "oklch(26% 0.009 248)",
+          "oklch(38% 0.009 248)",
+          "oklch(49% 0.009 248)",
+          "oklch(60% 0.009 248)",
+          "oklch(72% 0.009 248)",
+          "oklch(83% 0.009 248)",
+          "oklch(95% 0.009 248)"
+        ]
+      },
+      "save-text": {
+        "role": "neutral",
+        "displayName": "Save Text",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 90)",
+          "oklch(26% 0.000 90)",
+          "oklch(38% 0.000 90)",
+          "oklch(49% 0.000 90)",
+          "oklch(60% 0.000 90)",
+          "oklch(72% 0.000 90)",
+          "oklch(83% 0.000 90)",
+          "oklch(95% 0.000 90)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Person's name in the title block; LIÊN HỆ on the team page. Uppercase, text-wrap: balance."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Call and Zalo numbers; 19px variant for the Facebook handle and team number cells."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Names in team page rows. Uppercase."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "LƯU VÀO DANH BẠ on the save cell. Uppercase."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Row keys (GỌI, ZALO, FACEBOOK) in Ink Secondary; company cell at 700. Uppercase."
+      },
+      "annotation": {
+        "displayName": "Annotation",
+        "purpose": "Dimension figures, callout (700, .06em, caps), HÌNH MINH HOẠ note (13px, .08em, caps), footer product line."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base text; tabular-nums set on body for the whole page."
+      },
+      "role": {
+        "displayName": "Role",
+        "purpose": "Job title under the name, Ink Secondary."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Link-cell labels (600), team roles (500), footer address (400)."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Dimension lines drawing in (0.9s, 0.15s delay)."
+      },
+      {
+        "name": "plot",
+        "value": "cubic-bezier(.45, 0, .25, 1)",
+        "purpose": "Plotter reveal: render clip-path wipe and 2px scan line, 1.8s after 0.5s delay."
+      },
+      {
+        "name": "state",
+        "value": "background .2s",
+        "purpose": "Hover fill on save, rows and link cells."
+      },
+      {
+        "name": "float",
+        "value": "7s ease-in-out 2.4s infinite, translateY(-5px)",
+        "purpose": "Idle drift of the drawing frame after the reveal."
+      },
+      {
+        "name": "sweep",
+        "value": "7s ease-in-out 2.6s infinite, soft-light highlight",
+        "purpose": "Idle highlight across the art after the reveal."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Stops every animation and hides the scan line."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "0px",
+        "purpose": "One column, sheet max 480px, field clamp(300px, 44svh, 400px)."
+      },
+      {
+        "name": "sheet-wide",
+        "value": "880px",
+        "purpose": "Two columns 1.1fr 1fr, field left (min 520px), sheet max 1000px."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Save Cell",
+      "kind": "button",
+      "refersTo": "button-save",
+      "description": "The one redlined cell: saves the contact (.vcf). One per person page, under the role.",
+      "html": "<a class=\"ds-save\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M19 8v6M22 11h-6\"/></svg><span>Lưu vào danh bạ</span></a>",
+      "css": ":host{--paper:#FBFCFD;--ink:#12325A;--ink2:#48627F;--red:#C8102E;--red-d:#9E0C24;--wash:#EDF2F7;}.ds-save{display:flex;align-items:center;justify-content:center;gap:10px;min-height:66px;padding:10px 12px;background:var(--red);color:#fff;border:1px solid var(--ink);border-width:0 0 1px;text-decoration:none;font:700 23px/1 \"Barlow C\",\"Barlow Condensed\",sans-serif;letter-spacing:.05em;text-transform:uppercase;transition:background .2s;}.ds-save svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;}.ds-save:hover{background:var(--red-d);}.ds-save:active{transform:translateY(1px);}.ds-save:focus-visible{outline:3px solid var(--red);outline-offset:-3px;}"
+    },
+    {
+      "name": "Contact Row",
+      "kind": "custom",
+      "refersTo": "row-contact",
+      "description": "Call or Zalo row: key on the left, large tabular number on the right.",
+      "html": "<a class=\"ds-row\" href=\"#\"><span class=\"ds-k\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"/></svg>Gọi</span><span class=\"ds-v\">0974 387 181</span></a>",
+      "css": ":host{--paper:#FBFCFD;--ink:#12325A;--ink2:#48627F;--red:#C8102E;--red-d:#9E0C24;--wash:#EDF2F7;}.ds-row{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;padding:8px 12px;background:var(--paper);color:var(--ink);border-bottom:1px solid var(--ink);text-decoration:none;font-variant-numeric:tabular-nums;transition:background .2s;}.ds-row:hover{background:var(--wash);}.ds-row:focus-visible{outline:3px solid var(--red);outline-offset:-3px;}.ds-k{display:flex;align-items:center;gap:10px;color:var(--ink2);font:600 17px/1 \"Barlow C\",\"Barlow Condensed\",sans-serif;letter-spacing:.06em;text-transform:uppercase;}.ds-k svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;}.ds-v{font:700 28px/1 \"Barlow C\",\"Barlow Condensed\",sans-serif;letter-spacing:.02em;text-align:right;}"
+    },
+    {
+      "name": "Link Row",
+      "kind": "nav",
+      "refersTo": "link-cell",
+      "description": "Three equal ruled cells: directions, Google review, website.",
+      "html": "<nav class=\"ds-more\" aria-label=\"Thêm\"><a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/></svg>Chỉ đường</a><a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z\"/></svg>Đánh giá Google</a><a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z\"/></svg>Website</a></nav>",
+      "css": ":host{--paper:#FBFCFD;--ink:#12325A;--ink2:#48627F;--red:#C8102E;--red-d:#9E0C24;--wash:#EDF2F7;}.ds-more{display:grid;grid-template-columns:repeat(3,1fr);background:var(--paper);border-bottom:1px solid var(--ink);}.ds-more a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:76px;padding:10px 4px;text-align:center;color:var(--ink);text-decoration:none;font:600 14px/1.2 \"Barlow\",sans-serif;transition:background .2s;}.ds-more a+a{border-left:1px solid var(--ink);}.ds-more a:hover{background:var(--wash);}.ds-more a:focus-visible{outline:3px solid var(--red);outline-offset:-3px;}.ds-more svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;}"
+    },
+    {
+      "name": "Team Row",
+      "kind": "custom",
+      "refersTo": "team-number-cell",
+      "description": "Team page: name cell links to the person's page, fixed 138 px number cell calls.",
+      "html": "<div class=\"ds-team\"><a class=\"ds-who\" href=\"#\"><b>Mai Văn Trung</b><span>Giám đốc</span></a><a class=\"ds-num\" href=\"#\" aria-label=\"Gọi Mai Văn Trung 0963 021 639\">0963 021 639</a></div>",
+      "css": ":host{--paper:#FBFCFD;--ink:#12325A;--ink2:#48627F;--red:#C8102E;--red-d:#9E0C24;--wash:#EDF2F7;}.ds-team{display:grid;grid-template-columns:1fr 138px;min-height:76px;background:var(--paper);color:var(--ink);border-bottom:1px solid var(--ink);font-variant-numeric:tabular-nums;}.ds-team a{display:flex;align-items:center;color:inherit;text-decoration:none;transition:background .2s;}.ds-team a:hover{background:var(--wash);}.ds-team a:focus-visible{outline:3px solid var(--red);outline-offset:-3px;}.ds-who{flex-direction:column;align-items:flex-start!important;justify-content:center;gap:4px;padding:8px 8px 8px 12px;}.ds-who b{font:700 25px/1 \"Barlow C\",\"Barlow Condensed\",sans-serif;letter-spacing:.02em;text-transform:uppercase;}.ds-who span{color:var(--ink2);font:500 14px/1.2 \"Barlow\",sans-serif;}.ds-num{justify-content:flex-end;padding:0 10px 0 8px;border-left:1px solid var(--ink);font:700 19px/1 \"Barlow C\",\"Barlow Condensed\",sans-serif;letter-spacing:.02em;}"
+    },
+    {
+      "name": "Title Block Head",
+      "kind": "card",
+      "refersTo": null,
+      "description": "Company cell, name in condensed caps, role: the top of the khung tên.",
+      "html": "<div class=\"ds-tb\"><div class=\"ds-co\"><span class=\"ds-mark\">HTP DOOR</span><span>Hưng Thành Phát</span></div><h1 class=\"ds-nm\">Mai Trung Hiếu</h1><p class=\"ds-ro\">Quản lý kinh doanh</p></div>",
+      "css": ":host{--paper:#FBFCFD;--ink:#12325A;--ink2:#48627F;--red:#C8102E;--red-d:#9E0C24;--wash:#EDF2F7;}.ds-tb{background:var(--paper);color:var(--ink);border:2px solid var(--ink);}.ds-co{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 12px;min-height:64px;border-bottom:1px solid var(--ink);font:700 17px/1.1 \"Barlow C\",\"Barlow Condensed\",sans-serif;letter-spacing:.06em;text-transform:uppercase;}.ds-mark{font-weight:800;}.ds-nm{margin:0;padding:14px 12px 0;font:800 clamp(38px,11.5vw,52px)/.95 \"Barlow C\",\"Barlow Condensed\",sans-serif;text-transform:uppercase;letter-spacing:.005em;text-wrap:balance;}.ds-ro{margin:0;padding:6px 12px 14px;color:var(--ink2);font:500 17px/1.3 \"Barlow\",sans-serif;}"
+    },
+    {
+      "name": "Dimension Line",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Architectural width dimension: extension lines 4 px off the edge, dimension line 18 px out, oblique ticks.",
+      "html": "<div class=\"ds-dimwrap\"><div class=\"ds-door\"></div><div class=\"ds-dim\"><span>3.600</span></div></div>",
+      "css": ":host{--paper:#FBFCFD;--ink:#12325A;--ink2:#48627F;--red:#C8102E;--red-d:#9E0C24;--wash:#EDF2F7;}.ds-dimwrap{position:relative;width:220px;height:170px;padding:10px 20px;background:var(--paper);}.ds-door{width:180px;height:120px;border:1px solid var(--ink);}.ds-dim{position:absolute;left:20px;width:182px;top:144px;height:24px;border-inline:1px solid var(--ink);color:var(--ink);font:600 15px/1 \"Barlow C\",\"Barlow Condensed\",sans-serif;letter-spacing:.04em;font-variant-numeric:tabular-nums;}.ds-dim::before{content:\"\";position:absolute;left:0;right:0;top:18px;border-top:1px solid var(--ink);animation:ds-draw .9s cubic-bezier(.16,1,.3,1) .15s both;}.ds-dim::after{content:\"\";position:absolute;left:-6px;right:-6px;top:13px;height:11px;--t:linear-gradient(135deg,transparent 44%,var(--ink) 44% 56%,transparent 56%);background:var(--t) left/11px 11px no-repeat,var(--t) right/11px 11px no-repeat;}.ds-dim span{position:absolute;left:50%;top:18px;transform:translate(-50%,-50%);background:var(--paper);padding:2px 6px;}@keyframes ds-draw{from{transform:scale(0);}to{transform:none;}}@media (prefers-reduced-motion:reduce){.ds-dim::before{animation:none;}}"
+    },
+    {
+      "name": "Illustration Note",
+      "kind": "chip",
+      "refersTo": "drawing-note",
+      "description": "Required ruled note on every drawing field marking the render as an illustration.",
+      "html": "<p class=\"ds-note\">Hình minh hoạ</p>",
+      "css": ":host{--paper:#FBFCFD;--ink:#12325A;--ink2:#48627F;--red:#C8102E;--red-d:#9E0C24;--wash:#EDF2F7;}.ds-note{display:inline-block;margin:0;padding:3px 7px;border:1px solid var(--ink2);color:var(--ink2);background:var(--paper);font:600 13px/1 \"Barlow C\",\"Barlow Condensed\",sans-serif;letter-spacing:.08em;text-transform:uppercase;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Khung tên bản vẽ (the shop drawing's title block)",
+    "overview": "**Creative North Star: \"Khung tên bản vẽ\" (the shop drawing's title block)**\n\nEach page is one HTP shop drawing. A 3D door is measured with dimension lines, and the person is entered in the drawing's title block. The page is a white drafting sheet on a faint blue-grey grid, drawn in one navy ink. Redline red appears in one place, the save action. It deliberately avoids the link-in-bio look, a stack of rounded buttons under an avatar: every control here is a ruled cell in a table, and every edge is a drawn line.\n\nThe page is dense and built for one thumb outdoors. The name is set in heavy condensed caps, phone numbers in large tabular figures, and each target is at least 64 px tall. The drawing field draws itself in once (the line drawing wipes into the render behind a plotter scan line, then the dimension lines draw in) and then stays still apart from a slow idle drift. At 390×844 the save cell, call row and Zalo row all sit above the fold.\n\nScope: this system covers the web pages in `docs/` generated by `build.py` (`PAGE_CSS`, `head()`, `field()`, `CO`, `MORE`, `FOOT`, `person_page()`, `team_page()`). The print cards (`print/*.pdf`, `CARD_CSS` in `build.py`) still use the earlier brown/gold design. They are outside this system: don't copy their colours or layout into the web pages, and don't treat this file as their spec.",
+    "keyCharacteristics": [
+      "One navy drafting ink for every line, letter and icon; red only on the save action (and the focus ring).",
+      "A sheet with a 2 px border, an outer 1 px frame 8 px out, and zone ticks at quarters on the top and bottom edges.",
+      "A ruled title block: full-width cells divided by 1 px ink rules, with no gaps, cards or radii.",
+      "DIN-style condensed caps (Barlow Condensed) for names, labels and figures; Barlow for running text.",
+      "Tabular figures everywhere (`font-variant-numeric: tabular-nums` on body).",
+      "Architectural dimension lines: extension lines start 4 px off the door's measured edges, with oblique ticks.",
+      "AI renders are always marked \"HÌNH MINH HOẠ\" and are never presented as real HTP jobs."
+    ],
+    "rules": [
+      {
+        "name": "The One Redline Rule",
+        "body": "Red marks the save action and nothing else (the focus ring is the only other use). No red text, red icons, red dimension marks or second red button. The save cell is the one thing on the sheet that has been redlined.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Ink Rule",
+        "body": "Every line, letter and icon uses Drafting Ink or Ink Secondary. Hierarchy comes from weight, size and case, never from extra hues.",
+        "section": "colors"
+      },
+      {
+        "name": "The Logo Exception",
+        "body": "The HTP Door mark (`assets/mark.png`, brown door icon and gold \"HTP DOOR\") is the only colour on the sheet outside the palette. It's the brand logo, shown as-is in the company cell with `mix-blend-mode: multiply`. Don't sample its brown or gold for UI.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Figures are tabular across the whole page, and phone numbers are grouped 4-3-3 (`0974 387 181`). Numbers are the largest thing on a row, never the smallest.",
+        "section": "typography"
+      },
+      {
+        "name": "The Caps-for-Drawing Rule",
+        "body": "Condensed caps are for drawing furniture: the name, labels, figures, the callout and the note. Sentences (role, hint, footer address, link labels) stay in Barlow at sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Line-Weight Rule",
+        "body": "Hierarchy of structure is line weight: 2 px for the sheet and the field/title-block division, 1 px for everything inside. Separate things with rules, not with shadows, gaps or tinted panels.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** draw every new control as a full-width ruled cell in the title block: square corners, 1 px Drafting Ink rule, 12 px horizontal inset, at least 64 px tall.",
+      "**Do** keep the save cell the first action under the role, in Redline Red (#C8102E), above the fold at 390×844.",
+      "**Do** set names, labels, figures and drawing annotations in Barlow Condensed caps, and sentences in Barlow.",
+      "**Do** keep figures tabular and phone numbers grouped 4-3-3.",
+      "**Do** measure dimension lines and the callout anchor from the door's own line drawing (`geometry()`); never place them by eye.",
+      "**Do** mark every AI render \"HÌNH MINH HOẠ\" in the field and say in the footer that the 3D images are illustrations.",
+      "**Do** make a new person's art with `art/gen.sh`: a Nano Banana render, then a line drawing of the same framing from that render, in Drafting Ink (#12325A) on white. Then run `build.py`, which crops, feathers, tints and measures both.",
+      "**Do** give every shipped raster its provenance (impeccable embed-prompt; the renders and line drawings ship with `.webp.json` prompt records).",
+      "**Do** keep `prefers-reduced-motion` stopping every animation, including any you add."
+    ],
+    "donts": [
+      "**Don't** present an AI render as a real HTP job, and don't remove the \"HÌNH MINH HOẠ\" note.",
+      "**Don't** add staff portraits, avatars or generated faces of real people. The door is the picture.",
+      "**Don't** change the card URLs. `https://hughmai.github.io/htp-danh-thiep/<slug>/` is printed on NFC chips and QR codes and is frozen forever: never rename a slug, the repo or the GitHub account.",
+      "**Don't** use red anywhere except the save cell and the focus ring.",
+      "**Don't** round corners, add `box-shadow`, or float controls as separate cards or pills. That's the link-in-bio stack this system replaces.",
+      "**Don't** add a second accent colour or sample the logo's brown and gold for UI.",
+      "**Don't** take colours, type or layout from the print cards (`CARD_CSS`); they're the old brown/gold design and outside this system.",
+      "**Don't** add anything that delays the save cell on 4G: the render is the only preloaded image, fonts use `font-display: swap`, and there's no script except the iOS hint."
+    ]
+  }
+}
